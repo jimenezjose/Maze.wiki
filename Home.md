@@ -2,7 +2,7 @@ Welcome to the Maze wiki!
 Notes:
 
 Maze reduction serialization. compression.
-one cell is represented by two bits instead of 2 bytes (16 bits).
+one cell is represented by two bits instead of 4 bytes (32 bits).
 
 ```
 (base) josejimenez: Maze (master)$ du -h encodedMaze.txt 
