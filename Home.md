@@ -1,14 +1,14 @@
 Welcome to the Maze wiki!
 Notes:
 
-Maze reduction serialization. compression.
-one cell is represented by 2 bits instead of 4 bytes (32 bits).
+Maze reduction serialization. compression. 95% size reduction.
+one cell is represented by 2 bits instead of 5 bytes (40 bits). (one byte per edge + newline)
 
 ```
-(base) josejimenez: Maze (master)$ du -h encodedMaze.txt 
-4.0K    encodedMaze.txt
-(base) josejimenez: Maze (master)$ du datafile 
-8       datafile
+(base) josejimenez: Maze (master)$ wc -c encodedMaze.txt 
+    1286 encodedMaze.txt
+(base) josejimenez: Maze (master)$ wc -c datafile
+      72 datafile
 ```
 
-Reduction from 4 KB to 8 Bytes
+Reduction from 1286Bytes to 72Bytes
