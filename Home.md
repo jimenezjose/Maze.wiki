@@ -11,4 +11,4 @@ one cell is represented by 2 bits instead of 5 bytes (40 bits). (one byte per ed
       72 datafile
 ```
 
-Reduction from 1286Bytes to 72Bytes
+Reduction from 1286 Bytes to 72 Bytes.
