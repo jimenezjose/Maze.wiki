@@ -1,4 +1,3 @@
-Welcome to the Maze wiki!
 Notes:
 
 Maze reduction serialization. compression. 95% size reduction.
