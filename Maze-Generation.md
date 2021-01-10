@@ -1,6 +1,7 @@
 Randomly generating a maze, used to spawn new micromouse environments.
 
-[Source of Help](https://weblog.jamisbuck.org/2011/2/7/maze-generation-algorithm-recap)
+Source of Help:
+[maze generation blog](https://weblog.jamisbuck.org/2011/2/7/maze-generation-algorithm-recap)
 
 If you are familiar with [**Kruskal's Algorithm**](https://www.geeksforgeeks.org/kruskals-minimum-spanning-tree-algorithm-greedy-algo-2/) in creating a minimum spanning tree then this maze generation algorithm is a recap of Kruskal's Algorithm in a special use-case. Otherwise, if you are not familiar the following document does not assume so. Enjoy.
 _______________________________
