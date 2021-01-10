@@ -54,5 +54,8 @@ The problem with the approach above for a micromouse simulation is that there ex
 
 To mitigate this issue, complexity is added to the maze by introducing **cycles**. This can be done by simply adding an arbitrary amount of complementary edges that are not present in the maze. Now in this new environment, the micromouse will be tested in a realistic emulation where a **set of solutions** exists and the micromouse will then have to find the **shortest solution path**.
 
+#### Example
+This feature is currently in progress. Though, I have implemented this feature in my [Java Micromouse Simulator](https://github.com/jimenezjose/Micromouse_Simulator). [Here](https://github.com/jimenezjose/Micromouse_Simulator/blob/9dcf07a7aa69de793a8bd8ebf4bd7ab63b6e4cfc/src/Maze.java#L241) is the code for my maze generation algorithm for a square dimensional maze.
+
 ###### Author: Jose Jimenez-Olivas
 ###### Date:   January 9, 2020
